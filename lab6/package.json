@@ -1,0 +1,16 @@
+{
+  "name": "lab6-ci",
+  "version": "1.0.0",
+  "description": "Lab 6: simple Node.js project for GitHub Actions CI",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "node build.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
